@@ -1,0 +1,6 @@
+name: BasePlugin
+version: ${project.version}
+main: com.example.baseplugin.BasePlugin
+api-version: '26.4.1'
+description: Template plugin for Paper 26.4.1
+author: YourName
